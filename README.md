@@ -6,12 +6,12 @@ Browse your wallpaper collection from the Windows tray or a hotkey. Find an imag
 
 ## Sneak peeks
 
-|                                     Gallery                                     |                                     Carousel                                      |
-| :-----------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| Gallery | Carousel |
+| :---: | :---: |
 | ![Browsing wallpapers in Gallery](assets/simple-wallpaper-switcher-gallery.gif) | ![Browsing wallpapers in Carousel](assets/simple-wallpaper-switcher-carousel.gif) |
 
-|                                  Systemtray Menu                                |                                    Panel Types                                    |                                                                         |
-| :-----------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| Systemtray Menu | Panel Types |
+| :---: | :---: |
 | ![Quick menu](assets/simple-wallpaper-switcher-taskbar-quick-menu-v0.3.0.png) | ![Panel Types](assets/simple-wallpaper-switcher-panel-types-v0.3.0.png) |
 
 ## Get started
