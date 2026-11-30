@@ -1,40 +1,58 @@
 # Simple Wallpaper Switcher
 
+Browse your wallpaper collection from the Windows tray or a hotkey. Find an image, preview it in Gallery or Carousel, and apply it with an animated transition.
+
 ![Simple Wallpaper Switcher showing the picker and wallpaper changes](assets/simple-wallpaper-switcher-banner.gif)
 
-## Screenshots
-| Solid | Blurred |
-|:---:|:---:|
-| ![Solid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/simple-wallpaper-switcher-solid-material.png) | ![Blurred](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/simple-wallpaper-switcher-blur-material.png) |
+## Sneak peeks
 
-| Acrylic | Quick-menu |
-|:---:|:---:|
-| ![Acrylic](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/simple-wallpaper-switcher-acrylic-material.png) | ![Quick-menu](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/simple-wallpaper-switcher-taskbar-quick-menu.png) |
+|                                     Gallery                                     |                                     Carousel                                      |
+| :-----------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Browsing wallpapers in Gallery](assets/simple-wallpaper-switcher-gallery.gif) | ![Browsing wallpapers in Carousel](assets/simple-wallpaper-switcher-carousel.gif) |
 
-### Your wallpaper collection, ready when you are.
-
-Browse your wallpapers in a compact visual picker, choose a new look, and watch it transition onto your desktop.
-
-## Find your next wallpaper
-
-See your collection as a grid of thumbnails. Browse folders with the breadcrumb menu, click a wallpaper to apply it, or use the keyboard to move through your collection.
-
-## Stay in the flow
-
-Choose another wallpaper while a transition is running. The effect retargets to your latest choice, so you can keep browsing without waiting for each change to finish.
-
-## Make it yours
-
-Choose from the shared Emberveil themes and set the picker background to Solid, Blur, or Acrylic. Pick a transition effect, or let Random choose one for you.
+![Wallpaper Switcher quick menu](assets/simple-wallpaper-switcher-taskbar-quick-menu-v0.3.0.png)
 
 ## Get started
 
-Set your wallpaper folder in the mod settings, then open the picker from its tray icon or keyboard shortcut.
+1. Set **Wallpaper folder** in Windhawk. The picker supports JPEG, JFIF, PNG, BMP, and WebP.
+2. Open the picker from the tray icon or press **Ctrl+Alt+W**.
+3. Browse with the mouse wheel or arrow keys. Click a wallpaper or press **Enter** or **Space** to apply it.
 
-Click a thumbnail to apply it. Use the arrow keys to move, Enter or Space to apply, and the mouse wheel to change pages. Click the magnifying glass in the breadcrumb, or start typing, to filter filenames in the current folder. Press Escape to clear the search.
+Use the breadcrumb to browse subfolders. Click the magnifying glass or start typing to filter by filename. Press **Tab** to move between search and the results. **Esc** clears an active search or closes the picker.
 
-Supported image formats: JPEG, PNG, BMP, and WebP.
+## Gallery and Carousel
+
+- **Gallery** offers Compact, Fullscreen, and Honeycomb. Fullscreen Thumbnails supports **4 × 3**, **5 × 4**, and **7 × 5** layouts. At 7 × 5, each card shows its title and expands to show metadata on hover or selection.
+- **Carousel** offers Cover Flow, Deck, Curved Flow, Strip, Fan, Slanted Cards, and Straight Cards.
+- Use **Quick Edit** to position Compact Gallery or Carousel. Drag the cards or floating controls in Carousel and release to save the highlighted position.
+- Choose a theme, picker material, and control layout in Windhawk. Available materials vary by view.
+
+The **tray quick menu** gives you direct access to wallpaper switching, picker views, fullscreen density, wallpaper target and fit, wallpaper mode, and transitions.
+
+## Wallpaper mode
+
+**Picture** applies the wallpaper you choose. **Slideshow** changes it automatically at a configurable interval from one minute to one day, with optional Shuffle. Manually applying a wallpaper restarts the countdown.
+
+Choose the monitor under the pointer, all monitors, or a single wallpaper spanning the desktop. With **Monitor under cursor**, slideshow changes follow the pointer at the time of each change. Windows applies the chosen fit system-wide and uses Span positioning when the target is **Span across monitors**.
+
+Choose an effect such as Fade, Wave, Iris, or Split Reveal, or use **Random**. If you choose another wallpaper during a transition, the animation retargets to the latest selection.
+
+The last wallpaper applied stays in Windows after you disable or remove the mod.
+
+## Default shortcuts
+
+| Shortcut | Action |
+|---|---|
+| Ctrl+Alt+W | Open or close the picker |
+| Ctrl+Alt+N / P / R | Apply the next, previous, or a random wallpaper |
+| Ctrl+Shift+Alt+V | Switch between Gallery and Carousel |
+| Ctrl+Shift+V | Cycle the current picker’s layouts or styles |
+| Ctrl+Shift+T | Cycle wallpaper transitions |
+| Ctrl+Shift+E | Open Quick Edit |
+| Ctrl+Shift+F / O | Choose or open the wallpaper folder |
+
+Change shortcuts in Windhawk settings.
 
 ## License
 
-Licensed under the MIT License. See [LICENSE](LICENSE).
+Licensed under the [MIT License](LICENSE).
