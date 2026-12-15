@@ -1,60 +1,124 @@
 # Simple Wallpaper Switcher
 
-Browse your wallpaper collection from the Windows tray or a hotkey. Find an image, preview it in Gallery or Carousel, and apply it with an animated transition.
+Your wallpapers. Your style. Your way.
 
-![Simple Wallpaper Switcher showing the picker and wallpaper changes](assets/simple-wallpaper-switcher-banner.gif)
+Browse your wallpaper collection without leaving your desktop. Open a picker from the system tray or with a shortcut, find the image you want, and apply it with a smooth animated transition.
 
-## Sneak peeks
+![Simple Wallpaper Switcher — six picker views, 20+ layouts and animated wallpaper changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/hero.gif)
 
-| Gallery | Carousel |
-| :---: | :---: |
-| ![Browsing wallpapers in Gallery](assets/simple-wallpaper-switcher-gallery.gif) | ![Browsing wallpapers in Carousel](assets/simple-wallpaper-switcher-carousel.gif) |
+## Find your perfect view
 
-| Systemtray Menu | Panel Types |
-| :---: | :---: |
-| ![Quick menu](assets/simple-wallpaper-switcher-taskbar-quick-menu-v0.3.0.png) | ![Panel Types](assets/simple-wallpaper-switcher-panel-types-v0.3.0.png) |
+Choose from six distinctive picker views, each with its own layouts and interaction style.
+
+| Panel · Album | Strip · Slanted Cards | Sidebar · Large Previews |
+|:---:|:---:|:---:|
+| ![Compact Panel with an Album preview](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/panel-album.webp) | ![Horizontal strip of slanted wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/strip-slanted.webp) | ![Vertical sidebar with large wallpaper previews](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/sidebar-previews.webp) |
+
+| Fullscreen · Thumbnails | Carousel · Cover Flow | Terminal |
+|:---:|:---:|:---:|
+| ![Fullscreen thumbnail grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-thumbnails.webp) | ![Cover Flow carousel](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/carousel-cover-flow.webp) | ![Terminal-style wallpaper browser](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/terminal.webp) |
+
+### Explore Fullscreen
+
+Browse a regular thumbnail grid, explore Honeycomb, or turn your screen into a cinematic preview with Projection and Film Fan. The three Mosaic layouts make collections with mixed aspect ratios feel right at home.
+
+| Honeycomb | Projection | Film Fan |
+|:---:|:---:|:---:|
+| ![Honeycomb wallpaper grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-honeycomb.webp) | ![Monitor-sized Projection preview with filmstrip](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-projection.webp) | ![Film Fan preview and fanned wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-film-fan.webp) |
+
+| Justified | Masonry | Bento |
+|:---:|:---:|:---:|
+| ![Mosaic Justified rows with mixed image proportions](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-justified.webp) | ![Mosaic Masonry columns](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-masonry.webp) | ![Mosaic Bento grid with a prominent selected image](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-bento.webp) |
+
+**All available layouts**
+
+| Picker view | Layouts and display modes |
+|---|---|
+| Panel | Grid, Album, List |
+| Strip | Cards, Straight Cards, Slanted Cards, Cover Flow, Cards (two rows), Honeycomb (two rows) |
+| Sidebar | Grid, Large Previews, Details List, Honeycomb |
+| Fullscreen | Thumbnails, Honeycomb, Justified, Masonry, Bento, Projection, Film Fan |
+| Carousel | Deck, Cover Flow, Curved Flow, Fan, Strip, Straight Cards, Slanted Cards |
+| Terminal | Windowed, Fullscreen |
+
+Choose a default view and layout in Settings, then switch between views or layouts in either direction. Fullscreen supports landscape and portrait displays; available density and size controls adapt to the active layout.
+
+## Smooth by design
+
+Layouts have their own opening and navigation animations. Explore your collection with continuous browsing, and switch between Mosaic layouts with animated card movement and resizing.
+
+| Carousel navigation | Mosaic layouts | Wallpaper transitions |
+|:---:|:---:|:---:|
+| ![Animated Carousel navigation and layout changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-carousel.gif) | ![Animated transitions between Justified, Masonry and Bento](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-mosaic.gif) | ![Examples of animated wallpaper application](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-transitions.gif) |
+
+Choose from **20 wallpaper transition effects**, including Blur Fade, Slide, Wipe, Honeycomb, Ink Bleed, Ripple, Card Stunt and Golden Angle. Select a favorite effect, build your own Random pool, adjust the duration, or disable the animation entirely. Random avoids repeating the previous effect when alternatives are available.
+
+## Make it yours
+
+| Settings | Appearance | Desktop frame |
+|:---:|:---:|:---:|
+| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp) | ![Examples of picker surface and control materials](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-materials.webp) | ![Desktop with a rounded frame around its wallpaper](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.webp) |
+
+- **Themes:** choose Windows / System, Emberveil, Catppuccin, Dracula, Nord, Tokyo Night and more. Automatically switch between matching light and dark variants where available.
+- **Materials:** choose from Solid, Mica, Acrylic, Smoked-Out and Cards only where supported. Customize picker surfaces and separate controls independently.
+- **Control styles:** Full, Search only, Search + Layout, or None in supported layouts. Projection, Film Fan and Terminal retain their own interface styles.
+- **Quick Edit:** reposition supported pickers and remember their placement.
+- **Desktop frame:** optionally add a rounded desktop frame, with configurable gap, radius, backdrop color and display selection.
+
+## Your wallpaper collection
+
+- Add multiple local wallpaper folders and browse their subfolders using the breadcrumb.
+- Exclude specific folders and filenames, including filename patterns such as `%preview%`.
+- Search across your collection by filename.
+- Apply the next, previous or a random wallpaper from the tray or a global shortcut.
+- Use **Picture** mode for manual switching or **Slideshow** for automatic changes, with optional Shuffle and intervals from one minute to one day.
+- Choose the monitor under the pointer, all monitors, or a wallpaper spanning the desktop. Fullscreen browsing also supports portrait monitors.
+- Keep the current Windows wallpaper fit, or select Fill, Fit, Stretch, Tile or Center. Windows applies the chosen fit system-wide; Span requires Windows' Span positioning.
+
+Supported image formats: **JPEG / JFIF, PNG, BMP and WebP**.
 
 ## Get started
 
-1. Set **Wallpaper folder** in Windhawk. The picker supports JPEG, JFIF, PNG, BMP, and WebP.
-2. Open the picker from the tray icon or press **Ctrl+Alt+W**.
-3. Browse with the mouse wheel or arrow keys. Click a wallpaper or press **Enter** or **Space** to apply it.
+1. Install and enable Simple Wallpaper Switcher through Windhawk.
+2. Right-click the wallpaper switcher icon in the notification area and choose **Settings**.
+3. Open **Sources** and add one or more wallpaper folders. Alternatively, set the initial folder in Windhawk.
+4. In **General**, choose your preferred picker view and layout, then select **Save locally**.
+5. Press **Ctrl+Alt+W** or use the tray icon to open the picker.
 
-Use the breadcrumb to browse subfolders. Click the magnifying glass or start typing to filter by filename. Press **Tab** to move between search and the results. **Esc** clears an active search or closes the picker.
-
-## Gallery and Carousel
-
-- **Gallery** offers Compact, Fullscreen, and Honeycomb. Fullscreen Thumbnails supports **4 × 3**, **5 × 4**, and **7 × 5** layouts. At 7 × 5, each card shows its title and expands to show metadata on hover or selection.
-- **Carousel** offers Cover Flow, Deck, Curved Flow, Strip, Fan, Slanted Cards, and Straight Cards.
-- Use **Quick Edit** to position Compact Gallery or Carousel. Drag the cards or floating controls in Carousel and release to save the highlighted position.
-- Choose a theme, picker material, and control layout in Windhawk. Available materials vary by view.
-
-The **tray quick menu** gives you direct access to wallpaper switching, picker views, fullscreen density, wallpaper target and fit, wallpaper mode, and transitions.
-
-## Wallpaper mode
-
-**Picture** applies the wallpaper you choose. **Slideshow** changes it automatically at a configurable interval from one minute to one day, with optional Shuffle. Manually applying a wallpaper restarts the countdown.
-
-Choose the monitor under the pointer, all monitors, or a single wallpaper spanning the desktop. With **Monitor under cursor**, slideshow changes follow the pointer at the time of each change. Windows applies the chosen fit system-wide and uses Span positioning when the target is **Span across monitors**.
-
-Choose an effect such as Fade, Wave, Iris, or Split Reveal, or use **Random**. If you choose another wallpaper during a transition, the animation retargets to the latest selection.
-
-The last wallpaper applied stays in Windows after you disable or remove the mod.
+Browse with the mouse wheel or arrow keys. Click a wallpaper to apply it in the card-based views; Projection and Film Fan let you preview a selection before applying it. Press **Enter** or **Space** to apply the selection, or **Esc** to clear an active search or close the picker.
 
 ## Default shortcuts
 
 | Shortcut | Action |
 |---|---|
 | Ctrl+Alt+W | Open or close the picker |
-| Ctrl+Alt+N / P / R | Apply the next, previous, or a random wallpaper |
-| Ctrl+Shift+Alt+V | Switch between Gallery and Carousel |
-| Ctrl+Shift+V | Cycle the current picker’s layouts or styles |
+| Ctrl+Alt+N / P / R | Next / previous / random wallpaper |
+| Ctrl+Shift+Alt+V / B | Next / previous picker view |
+| Ctrl+Shift+V / B | Next / previous layout (Terminal uses F11) |
 | Ctrl+Shift+T | Cycle wallpaper transitions |
-| Ctrl+Shift+E | Open Quick Edit |
-| Ctrl+Shift+F / O | Choose or open the wallpaper folder |
+| Ctrl+Shift+E | Quick Edit in supported views |
+| Ctrl+Shift+F | Open the wallpaper sources browser |
+| Ctrl+Shift+O | Open the active wallpaper's folder |
+| Ctrl+Alt+S | Open SWS Settings while the picker is active |
+| F1 | Show keyboard shortcuts while the picker is active |
+| F11 | Toggle Terminal fullscreen while Terminal is active |
 
-Change shortcuts in Windhawk settings.
+Customize shortcuts using the built-in recorder under **Settings → Hotkeys**. The General page also allows you to lock view and layout shortcuts without disabling their mouse controls.
 
-## License
+## Upgrading to 0.4.0
 
-Licensed under the [MIT License](LICENSE).
+Version 0.4.0 introduces a dedicated Settings window, multiple sources, new picker layouts and additional transitions. Windhawk now shows only the essential quick-setup options.
+
+Existing settings are migrated where supported. If you see a migration notice on first launch, choose **Review settings** to check your preferences.
+
+- Local settings take precedence until you change the same setting in Windhawk.
+- **Settings → Advanced → Copy settings** exports your complete configuration as JSON for backup or import through Windhawk's advanced settings.
+- **Use Windhawk settings** clears local overrides.
+
+The last applied wallpaper and any fit applied by the mod remain in Windows after disabling or removing the mod.
+
+## Feedback and support
+
+Found a bug or have an idea for a new feature? Visit the [GitHub repository](https://github.com/hheitlager/simple-wallpaper-switcher/issues), or use **Settings → Advanced → Help & diagnostics**. Include your Windhawk and Windows versions, steps to reproduce and, if useful, the output of **Copy diagnostics**.
+
+Licensed under the [MIT License](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/LICENSE).
