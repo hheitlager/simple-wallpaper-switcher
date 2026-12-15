@@ -12,11 +12,11 @@ Choose from six distinctive picker views, each with its own layouts and interact
 
 | Panel · Album | Strip · Slanted Cards | Sidebar · Large Previews |
 |:---:|:---:|:---:|
-| ![Compact Panel with an Album preview](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/panel-album.png) | ![Horizontal strip of slanted wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/strip-slanted.png) | ![Vertical sidebar with large wallpaper previews](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/sidebar-previews.png) |
+| ![Compact Panel with an Album preview](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/panel-album.webp) | ![Horizontal strip of slanted wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/strip-slanted.webp) | ![Vertical sidebar with large wallpaper previews](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/sidebar-previews.webp) |
 
 | Fullscreen · Thumbnails | Carousel · Cover Flow | Terminal |
 |:---:|:---:|:---:|
-| ![Fullscreen thumbnail grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-thumbnails.png) | ![Cover Flow carousel](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/carousel-cover-flow.png) | ![Terminal-style wallpaper browser](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/terminal.png) |
+| ![Fullscreen thumbnail grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-thumbnails.webp) | ![Cover Flow carousel](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/carousel-cover-flow.webp) | ![Terminal-style wallpaper browser](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/terminal.webp) |
 
 ### Explore Fullscreen
 
@@ -24,11 +24,11 @@ Browse a regular thumbnail grid, explore Honeycomb, or turn your screen into a c
 
 | Honeycomb | Projection | Film Fan |
 |:---:|:---:|:---:|
-| ![Honeycomb wallpaper grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-honeycomb.png) | ![Monitor-sized Projection preview with filmstrip](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-projection.png) | ![Film Fan preview and fanned wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-film-fan.png) |
+| ![Honeycomb wallpaper grid](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-honeycomb.webp) | ![Monitor-sized Projection preview with filmstrip](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-projection.webp) | ![Film Fan preview and fanned wallpaper cards](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-film-fan.webp) |
 
 | Justified | Masonry | Bento |
 |:---:|:---:|:---:|
-| ![Mosaic Justified rows with mixed image proportions](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-justified.png) | ![Mosaic Masonry columns](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-masonry.png) | ![Mosaic Bento grid with a prominent selected image](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-bento.png) |
+| ![Mosaic Justified rows with mixed image proportions](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-justified.webp) | ![Mosaic Masonry columns](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-masonry.webp) | ![Mosaic Bento grid with a prominent selected image](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/fullscreen-bento.webp) |
 
 **All available layouts**
 
@@ -57,7 +57,7 @@ Choose from **20 wallpaper transition effects**, including Blur Fade, Slide, Wip
 
 | Settings | Appearance | Desktop frame |
 |:---:|:---:|:---:|
-| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.png) | ![Examples of picker surface and control materials](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-materials.png) | ![Desktop with a rounded frame around its wallpaper](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.png) |
+| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp) | ![Examples of picker surface and control materials](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-materials.webp) | ![Desktop with a rounded frame around its wallpaper](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.webp) |
 
 - **Themes:** choose Windows / System, Emberveil, Catppuccin, Dracula, Nord, Tokyo Night and more. Automatically switch between matching light and dark variants where available.
 - **Materials:** choose from Solid, Mica, Acrylic, Smoked-Out and Cards only where supported. Customize picker surfaces and separate controls independently.
