@@ -53,7 +53,7 @@ Choose from **20 wallpaper transition effects**, including Blur Fade, Slide, Wip
 
 | Settings | Appearance | Desktop frame |
 |:---:|:---:|:---:|
-| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp) | ![Diagonal comparison of Solid and Acrylic on the same picker](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-split.webp) | ![Desktop corner zoom comparing Frame off, subtle and pronounced](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.gif) |
+| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-preview.webp) | ![Diagonal comparison of Solid and Acrylic on the same picker](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-preview.webp) | ![Desktop corner zoom comparing Frame off, subtle and pronounced](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame-preview.gif) |
 
 - **Themes:** choose Windows / System, Emberveil, Catppuccin, Dracula, Nord, Tokyo Night and more. Automatically switch between matching light and dark variants where available.
 - **Materials:** choose from Solid, Mica, Acrylic, Smoked-Out and Cards only where supported. Customize picker surfaces and separate controls independently.
