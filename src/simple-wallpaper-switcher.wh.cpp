@@ -57,33 +57,23 @@ Choose a default view and layout in Settings, then switch between views or layou
 
 Layouts have their own opening and navigation animations. Explore your collection with continuous browsing, and switch between Mosaic layouts with animated card movement and resizing.
 
-| Carousel navigation | Mosaic layouts |
-|:---:|:---:|
-| ![Animated Carousel navigation and layout changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-carousel.gif) |
-
-### Wallpaper transitions
-
-![Animated transitions between Justified, Masonry and Bento](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/windhawk/motion-mosaic.gif)
+| Carousel navigation | Mosaic layouts | Wallpaper transitions |
+|:---:|:---:|:---:|
+| ![Animated Carousel navigation and layout changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-carousel.gif) | ![Animated transitions between Justified, Masonry and Bento](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/windhawk/motion-mosaic.gif) | ![Examples of animated wallpaper application](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/windhawk/motion-transitions.gif) |
 
 Choose from **20 wallpaper transition effects**, including Blur Fade, Slide, Wipe, Honeycomb, Ink Bleed, Ripple, Card Stunt and Golden Angle. Select a favorite effect, build your own Random pool, adjust the duration, or disable the animation entirely. Random avoids repeating the previous effect when alternatives are available.
 
 ## Make it yours
 
-### Appearance
-
-![Diagonal comparison of Solid and Acrylic on the same picker](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-split.webp)
+| Settings | Appearance | Desktop frame |
+|:---:|:---:|:---:|
+| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp) | ![Diagonal comparison of Solid and Acrylic on the same picker](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-split.webp) | ![Desktop corner zoom comparing Frame off, subtle and pronounced](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.gif) |
 
 - **Themes:** choose Windows / System, Emberveil, Catppuccin, Dracula, Nord, Tokyo Night and more. Automatically switch between matching light and dark variants where available.
 - **Materials:** choose from Solid, Mica, Acrylic, Smoked-Out and Cards only where supported. Customize picker surfaces and separate controls independently.
 - **Control styles:** Full, Search only, Search + Layout, or None in supported layouts. Projection, Film Fan and Terminal retain their own interface styles.
 - **Quick Edit:** reposition supported pickers and remember their placement.
-### Settings
-
-![Simple Wallpaper Switcher Settings showing the default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp)
-
-### Desktop frame
-
-Add a rounded frame around your wallpaper and adjust its gap, corner radius, backdrop color and display selection.
+- **Desktop frame:** optionally add a rounded desktop frame, with configurable gap, radius, backdrop color and display selection.
 
 ## Your wallpaper collection
 
