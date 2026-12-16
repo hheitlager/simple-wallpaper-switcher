@@ -1,10 +1,6 @@
-# Simple Wallpaper Switcher
-
-Your wallpapers. Your style. Your way.
+![Simple Wallpaper Switcher — six picker views, 20+ layouts and animated wallpaper changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/hero.gif)
 
 Browse your wallpaper collection without leaving your desktop. Open a picker from the system tray or with a shortcut, find the image you want, and apply it with a smooth animated transition.
-
-![Simple Wallpaper Switcher — six picker views, 20+ layouts and animated wallpaper changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/hero.gif)
 
 ## Find your perfect view
 
@@ -47,23 +43,33 @@ Choose a default view and layout in Settings, then switch between views or layou
 
 Layouts have their own opening and navigation animations. Explore your collection with continuous browsing, and switch between Mosaic layouts with animated card movement and resizing.
 
-| Carousel navigation | Mosaic layouts | Wallpaper transitions |
-|:---:|:---:|:---:|
-| ![Animated Carousel navigation and layout changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-carousel.gif) | ![Animated transitions between Justified, Masonry and Bento](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-mosaic.gif) | ![Examples of animated wallpaper application](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-transitions.gif) |
+| Carousel navigation | Mosaic layouts |
+|:---:|:---:|
+| ![Animated Carousel navigation and layout changes](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-carousel.gif) |
+
+### Wallpaper transitions
+
+![Animated transitions between Justified, Masonry and Bento](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/motion-mosaic.gif)
 
 Choose from **20 wallpaper transition effects**, including Blur Fade, Slide, Wipe, Honeycomb, Ink Bleed, Ripple, Card Stunt and Golden Angle. Select a favorite effect, build your own Random pool, adjust the duration, or disable the animation entirely. Random avoids repeating the previous effect when alternatives are available.
 
 ## Make it yours
 
-| Settings | Appearance | Desktop frame |
-|:---:|:---:|:---:|
-| ![Simple Wallpaper Switcher Settings showing default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp) | ![Examples of picker surface and control materials](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-materials.webp) | ![Desktop with a rounded frame around its wallpaper](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/desktop-frame.webp) |
+### Appearance
+
+![Diagonal comparison of Solid and Acrylic on the same picker](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/appearance-split.webp)
 
 - **Themes:** choose Windows / System, Emberveil, Catppuccin, Dracula, Nord, Tokyo Night and more. Automatically switch between matching light and dark variants where available.
 - **Materials:** choose from Solid, Mica, Acrylic, Smoked-Out and Cards only where supported. Customize picker surfaces and separate controls independently.
 - **Control styles:** Full, Search only, Search + Layout, or None in supported layouts. Projection, Film Fan and Terminal retain their own interface styles.
 - **Quick Edit:** reposition supported pickers and remember their placement.
-- **Desktop frame:** optionally add a rounded desktop frame, with configurable gap, radius, backdrop color and display selection.
+### Settings
+
+![Simple Wallpaper Switcher Settings showing the default view, layout and theme](https://raw.githubusercontent.com/hheitlager/simple-wallpaper-switcher/main/assets/v0.4.0/settings-general.webp)
+
+### Desktop frame
+
+Add a rounded frame around your wallpaper and adjust its gap, corner radius, backdrop color and display selection.
 
 ## Your wallpaper collection
 
@@ -82,7 +88,7 @@ Supported image formats: **JPEG / JFIF, PNG, BMP and WebP**.
 1. Install and enable Simple Wallpaper Switcher through Windhawk.
 2. Right-click the wallpaper switcher icon in the notification area and choose **Settings**.
 3. Open **Sources** and add one or more wallpaper folders. Alternatively, set the initial folder in Windhawk.
-4. In **General**, choose your preferred picker view and layout, then select **Save locally**.
+4. In **General**, choose your preferred picker view and layout, then select **Save** (or **Save locally** in portable Windhawk).
 5. Press **Ctrl+Alt+W** or use the tray icon to open the picker.
 
 Browse with the mouse wheel or arrow keys. Click a wallpaper to apply it in the card-based views; Projection and Film Fan let you preview a selection before applying it. Press **Enter** or **Space** to apply the selection, or **Esc** to clear an active search or close the picker.
@@ -107,13 +113,13 @@ Customize shortcuts using the built-in recorder under **Settings → Hotkeys**. 
 
 ## Upgrading to 0.4.0
 
-Version 0.4.0 introduces a dedicated Settings window, multiple sources, new picker layouts and additional transitions. Windhawk now shows only the essential quick-setup options.
+Version 0.4.0 introduces a dedicated Settings window, multiple sources, new picker layouts and additional transitions. Installed Windhawk and the SWS Settings window edit the same configuration. Portable Windhawk uses local storage for saves from SWS.
 
 Existing settings are migrated where supported. If you see a migration notice on first launch, choose **Review settings** to check your preferences.
 
-- Local settings take precedence until you change the same setting in Windhawk.
+- On installed Windhawk, the first successful save from SWS transfers your active local overrides to Windhawk settings.
 - **Settings → Advanced → Copy settings** exports your complete configuration as JSON for backup or import through Windhawk's advanced settings.
-- **Use Windhawk settings** clears local overrides.
+- **Use Windhawk settings** clears any remaining local overrides.
 
 The last applied wallpaper and any fit applied by the mod remain in Windows after disabling or removing the mod.
 
